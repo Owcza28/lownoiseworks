@@ -205,7 +205,7 @@
 
 <section id="attic" class="policy-section">
 <h1>Attic Privacy Policy</h1>
-<p class="updated">Last updated: 13 November 2026</p>
+<p class="updated">Last updated: 4 December 2026</p>
 <p>Attic is a local-first household inventory and subscription tracker published by Low Noise Works. This policy explains how information is handled when you use Attic, including optional accounts, cloud sync, and household sharing where available in your version and plan.</p>
 
 <h2>Who Is Responsible and How to Contact Us</h2>
@@ -225,6 +225,11 @@
 <p>You can use Attic's local inventory features without an account. Inventory and attachments are stored on your device. They are uploaded for cloud synchronization when you set up and use the relevant cloud features. Local-first does not mean that the app never makes network connections: security checks, Google SDK services, and font downloads may connect independently of inventory sync.</p>
 <p>If you create an account, Firebase Authentication processes your email address, password credentials, account identifier, and verification and sign-in information. Account and household services also process membership roles, invitations, plan or entitlement information, device identifiers used for sync, and synchronization timestamps.</p>
 <p>When cloud sync is active, records and supported attachments are processed through Google Firebase services, including Cloud Firestore and Cloud Storage. Cloud operations may use Cloud Functions. Availability and the data synchronized depend on the features enabled for your account.</p>
+
+<h2>Attic Premium and Family Subscriptions</h2>
+<p>When available, Attic Premium and Family are recurring subscriptions purchased through Google Play. Google handles checkout and payment details; Attic does not receive or store your full payment-card details. The price, currency, billing period, and renewal terms are displayed in Google Play before you confirm a purchase.</p>
+<p>To verify purchases, restore access, and prevent fraudulent reuse, Attic sends Google Play a pseudonymous identifier derived from your Attic account identifier. Our backend processes purchase tokens, product and base-plan identifiers, subscription status, expiry and verification timestamps, and the link to your Attic account. It checks purchases with Google Play and receives subscription and voided-purchase notifications from Google. These records are stored in server-protected Firebase services; household members cannot read purchase tokens.</p>
+<p>The household owner manages the subscription in Google Play. Canceling renewal normally preserves access through the paid period. If access expires or is suspended, shared cloud changes pause while existing household records remain available to authorized members for reading and export. Cancellation, expiry, and uninstalling the app do not automatically delete your Attic account or household. Account deletion requests are handled separately as described below; manage any active subscription in Google Play as well.</p>
 
 <h2>Household Sharing</h2>
 <p>If you create or join a shared household, other authorized members can access shared household content according to their permissions. Household administrators may access member contact information and manage membership. Invitations use the invitee's email address and an invitation code.</p>
